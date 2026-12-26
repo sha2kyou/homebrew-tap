@@ -1,6 +1,6 @@
 cask "capshe" do
-  version "2026.12.22.1"
-  sha256 "69410e800f5da10072c0d5f18cfbe7cbd53e8ed0bd0f23ba8e94ed0223446bb8"
+  version "2026.12.23"
+  sha256 "1c5e0ffd519969a91be1fe10049468edae845fb0f817f0a866330763038d382f"
 
   url "https://github.com/sha2kyou/Capshe/releases/download/v#{version}/Capshe-#{version}-macos.dmg"
   name "Capshe"
